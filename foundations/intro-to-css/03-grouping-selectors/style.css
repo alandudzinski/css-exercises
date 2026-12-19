@@ -1,1 +1,15 @@
 /* Add CSS Styling */
+.click, .no-click {
+    font-family: 'Helvetica', 'Times New Roman', 'sans-serif';
+    font-size: 28px;
+}
+
+.click {
+    background-color: #000000;
+    color: hsl(0, 0%, 100%);
+}
+
+.no-click {
+    background-color: yellow;
+
+}
